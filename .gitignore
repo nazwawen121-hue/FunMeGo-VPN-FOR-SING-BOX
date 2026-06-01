@@ -1,0 +1,28 @@
+# Go / Wails build outputs
+build/bin/
+build/portable/
+build/darwin/
+build/windows/installer/
+build/windows/*.exe
+build/windows/*.msi
+build/windows/*.zip
+build/windows/*.nsi
+
+# Frontend dependencies and build artifacts
+frontend/node_modules/
+frontend/dist/
+
+# Bundled proxy core binary
+core/sing-box.exe
+
+# Local logs and temporary files
+*.log
+*.tmp
+*.temp
+*.bak
+*.cache
+*.zip
+
+# Editor / OS junk
+.DS_Store
+Thumbs.db
